@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Keep data directories but ignore data files
+data/raw/*
+!data/raw/.gitkeep
+
+# Large generated data files
+data/cleaned_master.csv
+data/rfm_segments.csv
+
+# Python Dash dashboard (unused, using Tableau instead)
+dashboard/
